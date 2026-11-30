@@ -12,7 +12,7 @@
 		"automattic/jetpack-connection": "^9.19.1-alpha",
 		"automattic/jetpack-jitm": "^5.1.12-alpha",
 		"automattic/jetpack-logo": "^4.0.2",
-		"automattic/jetpack-plans": "^0.16.1",
+		"automattic/jetpack-plans": "^0.16.2-alpha",
 		"automattic/jetpack-status": "^7.1.2"
 	},
 	"require-dev": {
@@ -51,11 +51,6 @@
 	},
 	"minimum-stability": "dev",
 	"prefer-stable": true,
-	"config": {
-		"allow-plugins": {
-			"roots/wordpress-core-installer": true
-		}
-	},
 	"extra": {
 		"branch-alias": {
 			"dev-trunk": "0.30.x-dev"
