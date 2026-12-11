@@ -13,7 +13,7 @@
 		"automattic/jetpack-jitm": "^5.1.15",
 		"automattic/jetpack-logo": "^4.0.2",
 		"automattic/jetpack-plans": "^0.16.2",
-		"automattic/jetpack-status": "^7.1.3"
+		"automattic/jetpack-status": "^7.1.4-alpha"
 	},
 	"require-dev": {
 		"brain/monkey": "^2.6.2",
