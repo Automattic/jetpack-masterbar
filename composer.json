@@ -9,7 +9,7 @@
 		"automattic/jetpack-blaze": "^0.30.4",
 		"automattic/jetpack-compat": "^5.0.1",
 		"automattic/jetpack-device-detection": "^4.0.1",
-		"automattic/jetpack-connection": "^9.21.3",
+		"automattic/jetpack-connection": "^9.21.4-alpha",
 		"automattic/jetpack-jitm": "^5.1.15",
 		"automattic/jetpack-logo": "^4.0.2",
 		"automattic/jetpack-plans": "^0.16.2",
